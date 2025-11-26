@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>To-Do List</h1>
+      <p class="subtitle">Guarda tus tareas en el navegador (localStorage)</p>
+    </header>
+
+    <form id="todo-form" class="todo-form" aria-label="Añadir tarea">
+      <input id="todo-input" type="text" placeholder="Escribe una tarea y pulsa Añadir" aria-label="Texto de la tarea" required>
+      <button id="add-btn" type="submit">Añadir</button>
+    </form>
+
+    <section class="list-section">
+      <ul id="todo-list" class="todo-list" aria-live="polite"></ul>
+    </section>
+
+    <footer class="footer">
+      <small>To-Do app • Datos en `localStorage` • Responsive</small>
+    </footer>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+/* styles.css - Estilos responsive para To-Do List */
+:root{
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --primary:#2563eb;
+  --muted:#6b7280;
+  --danger:#ef4444;
+  --success:#10b981;
+  --radius:10px;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial}
+body{background:linear-gradient(180deg,var(--bg),#e9eef6);display:flex;align-items:center;justify-content:center;padding:24px}
+.container{width:100%;max-width:720px;background:var(--card);border-radius:var(--radius);box-shadow:0 6px 20px rgba(16,24,40,0.08);padding:20px}
+.header{margin-bottom:12px}
+.header h1{margin:0;font-size:1.5rem}
+.subtitle{margin:4px 0 0;color:var(--muted);font-size:0.9rem}
+
+.todo-form{display:flex;gap:8px;margin:16px 0}
+.todo-form input{flex:1;padding:10px 12px;border-radius:8px;border:1px solid #e6e9ef;font-size:1rem}
+.todo-form input:focus{outline:2px solid rgba(37,99,235,0.12);border-color:var(--primary)}
+.todo-form button{background:var(--primary);color:white;border:none;padding:10px 14px;border-radius:8px;cursor:pointer}
+.todo-form button:hover{filter:brightness(0.98)}
+
+.todo-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
+.todo-item{display:flex;align-items:center;gap:12px;padding:12px;border-radius:8px;border:1px solid #eef2ff;background:linear-gradient(180deg, #fff, #fbfdff)}
+.todo-item .text{flex:1;word-break:break-word}
+.todo-item .actions{display:flex;gap:6px}
+.action-btn{background:transparent;border:1px solid #e6e9ef;padding:6px 8px;border-radius:6px;cursor:pointer;font-size:0.9rem}
+.action-btn:hover{background:#f8fafc}
+
+/* Estilo para tarea completada */
+.todo-item.completed{opacity:0.7;background:linear-gradient(180deg,#f7fffb,#f0fdf4);border-color:rgba(16,185,129,0.12)}
+.todo-item.completed .text{text-decoration:line-through;color:var(--muted)}
+
+.checkbox{width:18px;height:18px;border-radius:4px;border:1px solid #cbd5e1;display:inline-flex;align-items:center;justify-content:center;cursor:pointer}
+.checkbox input{width:16px;height:16px}
+
+.empty{padding:28px;text-align:center;color:var(--muted)}
+
+.footer{margin-top:16px;text-align:center;color:var(--muted);font-size:0.85rem}
+
+/* Responsive */
+@media (max-width:480px){
+  .container{padding:14px}
+  .todo-form input{padding:10px}
+  .todo-form button{padding:10px}
+}
